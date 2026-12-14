@@ -54,34 +54,7 @@ navbar-light{
 
 
  
-/*****************Begin Handles background About Page***********************/
-slider2{    
-  
-  /*background: url("../images/completed_house1.jpg") no-repeat;*/
-  
- /* background: url("../images/wall1.jpg") no-repeat;*/
- /*background: url("../images/background_image1-not-reduced.png") no-repeat;*/
 
-  background: url("../images/home/world-map.png") no-repeat;
-  background-size: cover;
-  /*background-position: 50% 50%;*/
-  
-
-   /*  background-size: auto;*/
- /*padding: 200px 0 250px 0;*/
-
- /*padding: 350px 0 450px 0;*/
- 
-  padding: 400px 0 100px 0;
-
-
-  position: relative;
-
- /*background-color:ghostwhite;
- border:none ;*/
-  
- }
-/*****************End Handles background About Page***********************/
 
 
 
