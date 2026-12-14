@@ -164,6 +164,7 @@ footer{
 }
 
 
-footer{
-  margin:4rem;
+.addressMargin{
+  margin-bottom:4rem;
+  text-align: center;
 }
